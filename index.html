@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nandeswar P S (Nandu) &bull; Lifestyle, Travel &amp; Sports</title>
+  <meta name="description" content="Personal lifestyle, travel and sports portfolio of Nandeswar P S (Nandu) - Football Captain, Sunset & Travel Explorer, and Site Supervisor at Karyasthan Catering.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      --bg: #070a12;
+      --bg-surface: #0e1424;
+      --bg-card: rgba(22, 30, 49, 0.72);
+      --bg-card-hover: rgba(30, 41, 69, 0.9);
+      --border: rgba(148, 163, 184, 0.12);
+      --border-glow: rgba(56, 189, 248, 0.35);
+      
+      --accent-cyan: #38bdf8;
+      --accent-orange: #fb923c;
+      --accent-amber: #f59e0b;
+      --accent-emerald: #10b981;
+      --accent-purple: #a855f7;
+      --accent-rose: #f43f5e;
+
+      --text-primary: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-sub: #cbd5e1;
+
+      --gradient-sunset: linear-gradient(135deg, #f97316 0%, #ec4899 50%, #8b5cf6 100%);
+      --gradient-football: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);
+      --gradient-ocean: linear-gradient(135deg, #0284c7 0%, #38bdf8 50%, #818cf8 100%);
+
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 10% 10%, rgba(249, 115, 22, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 20%, rgba(56, 189, 248, 0.09) 0%, transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.07) 0%, transparent 50%),
+        radial-gradient(circle at 20% 85%, rgba(16, 185, 129, 0.07) 0%, transparent 45%);
+      background-attachment: fixed;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Ambient Vibe Bar */
+    .vibe-bar {
+      background: linear-gradient(90deg, #1e1b4b, #0f172a, #1e1b4b);
+      border-bottom: 1px solid rgba(139, 92, 246, 0.25);
+      padding: 8px 20px;
+      font-size: 13px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      color: var(--text-sub);
+    }
+
+    .vibe-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 2px 10px;
+      background: rgba(249, 115, 22, 0.15);
+      color: #fb923c;
+      border-radius: var(--radius-full);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Navigation */
+    .navbar {
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(7, 10, 18, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      transition: all 0.3s ease;
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 70px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .brand-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent-cyan);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .brand-title span {
+      background: var(--gradient-sunset);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Nav links ordered properly without wrapping */
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      list-style: none;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover {
+      color: #fff;
+      transform: translateY(-1px);
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      border-radius: var(--radius-full);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+    }
+
+    .btn-gradient {
+      background: var(--gradient-sunset);
+      color: #fff;
+      box-shadow: 0 4px 18px rgba(249, 115, 22, 0.35);
+    }
+
+    .btn-gradient:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(249, 115, 22, 0.5);
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: #20bd5a;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 90px 0 70px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .tag-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background: rgba(249, 115, 22, 0.12);
+      border: 1px solid rgba(249, 115, 22, 0.3);
+      border-radius: var(--radius-full);
+      color: var(--accent-orange);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: 56px;
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+    }
+
+    .hero-title .sunset-text {
+      background: var(--gradient-sunset);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text-sub);
+      margin-bottom: 18px;
+    }
+
+    .hero-bio {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 30px;
+      max-width: 560px;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .stats-row {
+      display: flex;
+      gap: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat-box h3 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .stat-box p {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Clean Hero Portrait Frame (no extra side pills) */
+    .hero-portrait-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      padding: 8px;
+      background: linear-gradient(135deg, rgba(249, 115, 22, 0.4), rgba(56, 189, 248, 0.2), rgba(168, 85, 247, 0.4));
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      max-width: 420px;
+      margin: 0 auto;
+      transition: all 0.35s ease;
+    }
+
+    .hero-portrait-frame:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 60px rgba(249, 115, 22, 0.3);
+    }
+
+    .hero-portrait-inner {
+      position: relative;
+      border-radius: calc(var(--radius-lg) - 4px);
+      overflow: hidden;
+      background: var(--bg-surface);
+    }
+
+    .hero-portrait-img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+
+    .hero-portrait-frame:hover .hero-portrait-img {
+      transform: scale(1.03);
+    }
+
+    .hero-portrait-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 24px;
+      background: linear-gradient(to top, rgba(7, 10, 18, 0.95) 0%, rgba(7, 10, 18, 0.6) 70%, transparent 100%);
+    }
+
+    .hero-portrait-caption h3 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .hero-portrait-caption p {
+      font-size: 13.5px;
+      color: var(--accent-orange);
+      font-weight: 600;
+    }
+
+    /* Section Styling */
+    .section {
+      padding: 85px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 50px;
+    }
+
+    .section-label {
+      font-size: 12.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent-orange);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: 38px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 14px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--text-muted);
+    }
+
+    /* Travel Spotlight Banner */
+    .travel-showcase {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+      align-items: center;
+    }
+
+    .travel-img-box {
+      height: 100%;
+      min-height: 420px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .travel-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+
+    .travel-showcase:hover .travel-img {
+      transform: scale(1.05);
+    }
+
+    .travel-details {
+      padding: 40px;
+    }
+
+    .travel-quote {
+      font-size: 20px;
+      font-style: italic;
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      margin-bottom: 16px;
+      line-height: 1.4;
+      border-left: 3px solid var(--accent-orange);
+      padding-left: 16px;
+    }
+
+    /* Interactive Filter Tabs */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      padding: 8px 18px;
+      border-radius: var(--radius-full);
+      font-size: 13.5px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--gradient-sunset);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.3);
+    }
+
+    /* Gallery Cards Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .media-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: all 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .media-card:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-6px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
+    }
+
+    .media-img-wrap {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      overflow: hidden;
+      background: #111827;
+    }
+
+    .media-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .media-card:hover .media-img {
+      transform: scale(1.06);
+    }
+
+    .media-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+      font-size: 11.5px;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .media-badge-travel {
+      background: rgba(249, 115, 22, 0.85);
+      color: #fff;
+    }
+
+    .media-badge-sports {
+      background: rgba(16, 185, 129, 0.85);
+      color: #fff;
+    }
+
+    .media-badge-culture {
+      background: rgba(56, 189, 248, 0.85);
+      color: #fff;
+    }
+
+    .media-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .media-title {
+      font-size: 18.5px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .media-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .media-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    /* Karyasthan Catering Section */
+    .catering-section {
+      background: rgba(14, 20, 36, 0.5);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .catering-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .catering-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 14px;
+      background: rgba(168, 85, 247, 0.15);
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      color: var(--accent-purple);
+      border-radius: var(--radius-full);
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .catering-title {
+      font-size: 30px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .catering-role {
+      font-size: 17px;
+      color: var(--accent-cyan);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .catering-desc {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+
+    .feature-item i {
+      color: var(--accent-emerald);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .catering-stats-box {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .c-stat h4 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .c-stat p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Modal Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(0, 0, 0, 0.9);
+      backdrop-filter: blur(12px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox-content {
+      max-width: 900px;
+      width: 100%;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 36px;
+      height: 36px;
+      background: rgba(0, 0, 0, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      color: #fff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+    }
+
+    .lightbox-img {
+      width: 100%;
+      max-height: 520px;
+      object-fit: contain;
+      background: #000;
+    }
+
+    .lightbox-info {
+      padding: 24px;
+    }
+
+    .lightbox-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .lightbox-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* Contact Section */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(22, 30, 49, 0.8), rgba(14, 20, 36, 0.95));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .contact-channels {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .channel-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 18px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      color: var(--text-primary);
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .channel-item:hover {
+      background: rgba(249, 115, 22, 0.1);
+      border-color: var(--accent-orange);
+      transform: translateX(4px);
+    }
+
+    .channel-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .channel-text h4 {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .channel-text p {
+      font-size: 15px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .footer a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero-grid, .travel-showcase, .catering-card, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-title {
+        font-size: 42px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero-title {
+        font-size: 34px;
+      }
+
+      .stats-row {
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .contact-card {
+        padding: 28px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ambient Vibe Status Bar -->
+  <div class="vibe-bar">
+    <span class="vibe-pill">Now In Season</span>
+    <span>🌅 Sunset Chasing &bull; ⚽ Kerala Football &bull; 🎪 Karyasthan Catering Operations</span>
+  </div>
+
+  <!-- Navigation with Correct Logical Order -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-brand">
+        <img src="assets/nandeswar_anime.jpg" alt="Nandeswar P S" class="brand-avatar">
+        <div class="brand-title">NANDESWAR <span>P S</span></div>
+      </a>
+
+      <!-- Correct Order: About -> Travel -> Football -> Gallery -> Catering -> Contact -->
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link"><i data-lucide="user" style="width: 15px; height: 15px;"></i> About</a></li>
+        <li><a href="#travel" class="nav-link"><i data-lucide="compass" style="width: 15px; height: 15px;"></i> Travel &amp; Sunsets</a></li>
+        <li><a href="#sports" class="nav-link"><i data-lucide="trophy" style="width: 15px; height: 15px;"></i> Football Arena</a></li>
+        <li><a href="#gallery" class="nav-link"><i data-lucide="image" style="width: 15px; height: 15px;"></i> Gallery</a></li>
+        <li><a href="#catering" class="nav-link"><i data-lucide="briefcase" style="width: 15px; height: 15px;"></i> Karyasthan Catering</a></li>
+        <li><a href="#contact" class="nav-link"><i data-lucide="phone-call" style="width: 15px; height: 15px;"></i> Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/917356154634" target="_blank" class="btn btn-whatsapp">
+          <i data-lucide="message-circle" style="width: 16px; height: 16px;"></i>
+          <span>WhatsApp</span>
+        </a>
+        <a href="resume.html" target="_blank" class="btn btn-outline">
+          <i data-lucide="file-text" style="width: 16px; height: 16px;"></i>
+          <span>Resume</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. Hero / About Section -->
+  <section class="hero" id="about">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-info">
+          <div class="tag-badge">
+            <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i>
+            <span>Travel Explorer &bull; Football Captain &bull; Operations</span>
+          </div>
+          <h1 class="hero-title">
+            NANDESWAR <span class="sunset-text">P S</span>
+          </h1>
+          <p class="hero-sub">
+            Known as <em>Nandu</em> &bull; Irinjalakuda, Thrissur, Kerala
+          </p>
+          <p class="hero-bio">
+            Passionate traveler seeking golden sunsets across Kerala, championship-winning Football Captain on the pitch, and Site Supervisor delivering flawless banquet hospitality at <strong>Karyasthan Catering</strong>.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#travel" class="btn btn-gradient">
+              <i data-lucide="compass" style="width: 16px; height: 16px;"></i>
+              <span>Explore Travel &amp; Sunsets</span>
+            </a>
+            <a href="https://wa.me/917356154634" target="_blank" class="btn btn-whatsapp">
+              <i data-lucide="message-circle" style="width: 16px; height: 16px;"></i>
+              <span>Chat on WhatsApp</span>
+            </a>
+            <a href="resume.html" target="_blank" class="btn btn-outline">
+              <i data-lucide="download" style="width: 16px; height: 16px;"></i>
+              <span>View Resume</span>
+            </a>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <h3>2x</h3>
+              <p>Football Captain</p>
+            </div>
+            <div class="stat-box">
+              <h3>2024</h3>
+              <p>Keralotsavam Finalist</p>
+            </div>
+            <div class="stat-box">
+              <h3>Karyasthan</h3>
+              <p>Site Supervisor</p>
+            </div>
+            <div class="stat-box">
+              <h3>B.Com</h3>
+              <p>Co-operation Graduate</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean, Premium Hero Portrait (No side pills/boxes) -->
+        <div class="hero-display">
+          <div class="hero-portrait-frame">
+            <div class="hero-portrait-inner">
+              <img src="assets/nandeswar_anime.jpg" alt="Nandeswar P S (Nandu) - Anime Edition" class="hero-portrait-img">
+              <div class="hero-portrait-caption">
+                <h3>NANDESWAR P S</h3>
+                <p>Athlete &bull; Traveler &bull; Operations Specialist</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Travel & Sunsets Section (Placed First Per User Interest!) -->
+  <section class="section" id="travel" style="background: rgba(14, 20, 36, 0.45);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Wanderlust &amp; Horizons</div>
+        <h2 class="section-title">Travel &amp; Sunset Diaries</h2>
+        <p class="section-desc">
+          Exploring peaceful corners, scenic backwaters, and catching golden hours across Kerala.
+        </p>
+      </div>
+
+      <div class="travel-showcase">
+        <div class="travel-img-box" onclick="openLightbox('assets/sunset_kerala.png', 'Golden Hour Reflections', 'Chasing serene twilight horizons across Kerala\'s backwaters. Nothing clears the mind like a tranquil sunset at the water\'s edge.')" style="cursor: pointer;">
+          <img src="assets/sunset_kerala.png" alt="Kerala Sunset Over Lake" class="travel-img">
+          <div style="position: absolute; bottom: 16px; left: 16px; background: rgba(0,0,0,0.7); backdrop-filter: blur(8px); padding: 6px 14px; border-radius: var(--radius-full); font-size: 12px; color: #fb923c; font-weight: 700;">
+            <i data-lucide="camera" style="width: 13px; height: 13px; display: inline;"></i> Click to Enlarge
+          </div>
+        </div>
+
+        <div class="travel-details">
+          <div style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; background: rgba(249, 115, 22, 0.15); border: 1px solid rgba(249, 115, 22, 0.35); color: var(--accent-orange); border-radius: var(--radius-full); font-size: 12px; font-weight: 700; margin-bottom: 14px;">
+            <i data-lucide="sun" style="width: 14px; height: 14px;"></i>
+            <span>Sunset Enthusiast</span>
+          </div>
+
+          <div class="travel-quote">
+            "Sunsets are proof that no matter what happened today, every day can end beautifully."
+          </div>
+
+          <p style="font-size: 14.5px; color: var(--text-muted); line-height: 1.7; margin-bottom: 24px;">
+            Travel isn't just a hobby &mdash; it's a way of discovering serenity, meeting new people, and exploring God's Own Country. From dusk boat rides along backwaters to spontaneous road trips with friends, every journey brings fresh perspective and lasting memories.
+          </p>
+
+          <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px;">
+            <span style="padding: 6px 14px; background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: var(--radius-full); font-size: 12.5px; color: var(--text-sub);">
+              🌅 Golden Hours
+            </span>
+            <span style="padding: 6px 14px; background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: var(--radius-full); font-size: 12.5px; color: var(--text-sub);">
+              🌊 Kerala Waterways
+            </span>
+            <span style="padding: 6px 14px; background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: var(--radius-full); font-size: 12.5px; color: var(--text-sub);">
+              🏍️ Road Trips
+            </span>
+          </div>
+
+          <a href="https://wa.me/917356154634?text=Hey%20Nandu!%20Saw%20your%20sunset%20and%20travel%20photos" target="_blank" class="btn btn-gradient">
+            <i data-lucide="send" style="width: 15px; height: 15px;"></i>
+            <span>Share Travel Spots</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Football Arena Section -->
+  <section class="section" id="sports">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">On The Pitch</div>
+        <h2 class="section-title">The Football Leadership Arena</h2>
+        <p class="section-desc">
+          Leading KFC Kottanellur &amp; Tharananellur College squads with tactical discipline, passion, and team spirit.
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: center;">
+        <div style="border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border); box-shadow: 0 16px 36px rgba(0,0,0,0.5); cursor: pointer;" onclick="openLightbox('assets/football_team.jpg', 'KFC Kottanellur &bull; Keralotsavam 2024 Runners-up', 'Proudly captaining the squad in Keralotsavam 2024. Hard work, grit, and unity brought us straight to the podium. We will bounce back again!')">
+          <img src="assets/football_team.jpg" alt="Football Captain Nandeswar" style="width: 100%; height: auto; display: block;">
+        </div>
+
+        <div>
+          <div style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.35); color: var(--accent-emerald); border-radius: var(--radius-full); font-size: 13px; font-weight: 700; margin-bottom: 16px;">
+            <i data-lucide="shield" style="width: 14px; height: 14px;"></i>
+            <span>Team Captain &bull; College &amp; Panchayat</span>
+          </div>
+          <h3 style="font-size: 32px; font-weight: 800; color: #fff; margin-bottom: 14px; line-height: 1.25;">
+            KFC Kottanellur &bull; Keralotsavam 2024 Finalist
+          </h3>
+          <p style="font-size: 15px; color: var(--text-muted); line-height: 1.7; margin-bottom: 22px;">
+            Captain of the <strong>Tharananellur Arts &amp; Science College</strong> Football Squad and the <strong>Panchayat Football Team (KFC Kottanellur)</strong>. Led the squad through intensive training and high-voltage matches, clinching the <strong>Runners-Up trophy at Keralotsavam 2024</strong>.
+          </p>
+
+          <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+            <div style="display: flex; gap: 12px; align-items: flex-start;">
+              <i data-lucide="check-circle" style="color: var(--accent-emerald); width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px;"></i>
+              <span style="font-size: 14px; color: var(--text-sub);"><strong>Match Leadership:</strong> Setting formations, motivating teammates, and turning match momentum in the final minutes.</span>
+            </div>
+            <div style="display: flex; gap: 12px; align-items: flex-start;">
+              <i data-lucide="check-circle" style="color: var(--accent-emerald); width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px;"></i>
+              <span style="font-size: 14px; color: var(--text-sub);"><strong>Team Camaraderie:</strong> Fostering mutual respect, tactical communication, and brotherhood.</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/917356154634?text=Let%27s%20talk%20football%20and%20matches!" target="_blank" class="btn btn-outline" style="border-color: var(--accent-emerald); color: var(--accent-emerald);">
+            <i data-lucide="trophy" style="width: 16px; height: 16px;"></i>
+            <span>Talk Football &amp; Fixtures</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Moments & Media Gallery -->
+  <section class="section" id="gallery" style="background: rgba(14, 20, 36, 0.45);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Moments &amp; Memories</div>
+        <h2 class="section-title">The Life &amp; Passion Gallery</h2>
+        <p class="section-desc">
+          Filtered stories from serene sunsets, football tournaments, and Kerala festival culture.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-tabs">
+        <button class="tab-btn active" onclick="filterGallery('all')">
+          <i data-lucide="grid" style="width: 15px; height: 15px;"></i> All Stories
+        </button>
+        <button class="tab-btn" onclick="filterGallery('travel')">
+          <i data-lucide="sun" style="width: 15px; height: 15px;"></i> Travel &amp; Sunsets
+        </button>
+        <button class="tab-btn" onclick="filterGallery('sports')">
+          <i data-lucide="trophy" style="width: 15px; height: 15px;"></i> Football &amp; Sports
+        </button>
+        <button class="tab-btn" onclick="filterGallery('brotherhood')">
+          <i data-lucide="heart" style="width: 15px; height: 15px;"></i> Brotherhood &amp; Culture
+        </button>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="gallery-grid">
+        <!-- 1. Sunset Travel Image -->
+        <div class="media-card" data-category="travel" onclick="openLightbox('assets/sunset_kerala.png', 'Golden Hour Reflections', 'Chasing serene twilight horizons across Kerala\'s backwaters. Nothing clears the mind like a tranquil sunset at the water\'s edge.')">
+          <div class="media-img-wrap">
+            <img src="assets/sunset_kerala.png" alt="Kerala Sunset" class="media-img">
+            <div class="media-badge media-badge-travel">
+              <i data-lucide="compass" style="width: 12px; height: 12px;"></i> Travel &bull; Sunsets
+            </div>
+          </div>
+          <div class="media-body">
+            <h3 class="media-title">Golden Hour Over Water</h3>
+            <p class="media-desc">
+              Tranquil dusk moments, rich orange skies, and peaceful waters. Travel is my favorite way to recharge and find new inspiration.
+            </p>
+            <div class="media-footer">
+              <span><i data-lucide="map-pin" style="width: 12px; height: 12px; display: inline;"></i> Kerala Lakes &amp; Backwaters</span>
+              <span style="color: var(--accent-orange); font-weight: 600;">View Story &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Football Team Image -->
+        <div class="media-card" data-category="sports" onclick="openLightbox('assets/football_team.jpg', 'KFC Kottanellur &bull; Keralotsavam 2024 Runners-up', 'Proudly captaining the squad in Keralotsavam 2024. Hard work, grit, and unity brought us straight to the podium. We will bounce back again!')">
+          <div class="media-img-wrap">
+            <img src="assets/football_team.jpg" alt="KFC Kottanellur Football Team" class="media-img">
+            <div class="media-badge media-badge-sports">
+              <i data-lucide="trophy" style="width: 12px; height: 12px;"></i> Keralotsavam 2024
+            </div>
+          </div>
+          <div class="media-body">
+            <h3 class="media-title">KFC Kottanellur Squad ⚽❤️</h3>
+            <p class="media-desc">
+              Keralotsavam 2024 Runners-Up! Leading the boys on the pitch as Captain &mdash; building unstoppable team chemistry and tournament resilience.
+            </p>
+            <div class="media-footer">
+              <span><i data-lucide="award" style="width: 12px; height: 12px; display: inline;"></i> Tournament Finalists</span>
+              <span style="color: var(--accent-emerald); font-weight: 600;">View Story &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Friends & Culture Image -->
+        <div class="media-card" data-category="brotherhood" onclick="openLightbox('assets/kerala_culture.png', 'Mundu Vibes &amp; Temple Brotherhood', 'Cherished celebrations with the core crew in traditional Kasavu mundu. Pure smiles, festive culture, and timeless camaraderie.')">
+          <div class="media-img-wrap">
+            <img src="assets/kerala_culture.png" alt="Friends in Traditional Kerala Attire" class="media-img">
+            <div class="media-badge media-badge-culture">
+              <i data-lucide="users" style="width: 12px; height: 12px;"></i> Brotherhood
+            </div>
+          </div>
+          <div class="media-body">
+            <h3 class="media-title">Festive Culture &amp; Friends</h3>
+            <p class="media-desc">
+              Traditional Kerala style with the brothers. Celebrating temple festivals, shared laughter, and bonds that stay strong for life.
+            </p>
+            <div class="media-footer">
+              <span><i data-lucide="sparkles" style="width: 12px; height: 12px; display: inline;"></i> Thrissur Festivals</span>
+              <span style="color: var(--accent-cyan); font-weight: 600;">View Story &rarr;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Karyasthan Catering Professional Section -->
+  <section class="section catering-section" id="catering">
+    <div class="container">
+      <div class="catering-card">
+        <div>
+          <div class="catering-badge">
+            <i data-lucide="calendar" style="width: 14px; height: 14px;"></i>
+            <span>Professional Operations</span>
+          </div>
+          <h2 class="catering-title">Karyasthan Catering</h2>
+          <div class="catering-role">Site Supervisor &bull; Banquet &amp; Event Operations</div>
+          <p class="catering-desc">
+            Grand weddings and high-profile Kerala banquets require clockwork precision. As Site Supervisor at <strong>Karyasthan Catering</strong>, I manage end-to-end site setups, workforce distribution, buffet presentation standards, and customer service satisfaction under high-pressure event timelines.
+          </p>
+
+          <ul class="feature-list">
+            <li class="feature-item">
+              <i data-lucide="check-circle-2"></i>
+              <span><strong>Banquet Flow:</strong> Supervised table layouts, live cooking stations, and timely food replenishments.</span>
+            </li>
+            <li class="feature-item">
+              <i data-lucide="check-circle-2"></i>
+              <span><strong>Workforce Management:</strong> Led server teams, delegated responsibilities, and ensured high hospitality standards.</span>
+            </li>
+            <li class="feature-item">
+              <i data-lucide="check-circle-2"></i>
+              <span><strong>Client Relations:</strong> Immediate on-site issue resolution ensuring wedding families and guests enjoy a seamless celebration.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="catering-stats-box">
+            <div class="c-stat">
+              <h4>100%</h4>
+              <p>On-Site Dedication</p>
+            </div>
+            <div class="c-stat">
+              <h4>Large Scale</h4>
+              <p>Weddings &amp; Banquets</p>
+            </div>
+            <div class="c-stat">
+              <h4>Operations</h4>
+              <p>Logistics &amp; Quality Control</p>
+            </div>
+            <div class="c-stat">
+              <h4>Hospitality</h4>
+              <p>Guest Service Focus</p>
+            </div>
+          </div>
+
+          <div style="margin-top: 24px; padding: 20px; background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border); border-radius: var(--radius-md);">
+            <h4 style="font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 6px;">Academic Foundation:</h4>
+            <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 12px;">
+              <strong>B.Com in Co-operation</strong> &bull; Tharananellur Arts &amp; Science College, Irinjalakuda. Combining financial acumen, billing, and accounting discipline with hands-on site management.
+            </p>
+            <a href="resume.html" target="_blank" class="btn btn-outline" style="font-size: 12.5px; padding: 6px 14px;">
+              <i data-lucide="file-text" style="width: 14px; height: 14px;"></i>
+              <span>View Professional Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Contact & Connect Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div class="contact-grid">
+          <div>
+            <div class="tag-badge" style="background: rgba(56, 189, 248, 0.15); color: #38bdf8; border-color: rgba(56, 189, 248, 0.3);">
+              <i data-lucide="zap" style="width: 14px; height: 14px;"></i>
+              <span>Always Connected</span>
+            </div>
+            <h2 style="font-size: 34px; font-weight: 800; color: #fff; margin-bottom: 12px;">
+              Let's Connect &bull; Reach Out
+            </h2>
+            <p style="font-size: 15px; color: var(--text-muted); line-height: 1.6;">
+              Whether you want to discuss full-time roles, event site management with Karyasthan, organize a football match, or share travel spots &mdash; my inbox and WhatsApp are always open!
+            </p>
+
+            <div class="contact-channels">
+              <!-- WhatsApp -->
+              <a href="https://wa.me/917356154634" target="_blank" class="channel-item">
+                <div class="channel-icon" style="background: rgba(37, 211, 102, 0.15); color: #25d366;">
+                  <i data-lucide="message-circle" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div class="channel-text">
+                  <h4>WhatsApp (Instant)</h4>
+                  <p>+91 73561 54634</p>
+                </div>
+              </a>
+
+              <!-- Phone Call -->
+              <a href="tel:+917356154634" class="channel-item">
+                <div class="channel-icon" style="background: rgba(56, 189, 248, 0.15); color: #38bdf8;">
+                  <i data-lucide="phone" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div class="channel-text">
+                  <h4>Phone</h4>
+                  <p>+91 73561 54634</p>
+                </div>
+              </a>
+
+              <!-- Email -->
+              <a href="mailto:Nandunanduz655@gmail.com" class="channel-item">
+                <div class="channel-icon" style="background: rgba(244, 63, 94, 0.15); color: #f43f5e;">
+                  <i data-lucide="mail" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div class="channel-text">
+                  <h4>Email</h4>
+                  <p>Nandunanduz655@gmail.com</p>
+                </div>
+              </a>
+
+              <!-- Location -->
+              <div class="channel-item">
+                <div class="channel-icon" style="background: rgba(249, 115, 22, 0.15); color: #f97316;">
+                  <i data-lucide="map-pin" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div class="channel-text">
+                  <h4>Location</h4>
+                  <p>Irinjalakuda, Thrissur, Kerala</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Message Card -->
+          <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 32px;">
+            <h3 style="font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 6px;">Send Nandu a Message</h3>
+            <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 20px;">Quick direct email dispatch</p>
+            <form onsubmit="event.preventDefault(); window.location.href='mailto:Nandunanduz655@gmail.com?subject=' + encodeURIComponent(document.getElementById('c-subj').value) + '&body=' + encodeURIComponent(document.getElementById('c-body').value);">
+              <div style="margin-bottom: 16px;">
+                <label style="display: block; font-size: 13px; font-weight: 600; color: var(--text-sub); margin-bottom: 6px;">Subject</label>
+                <input type="text" id="c-subj" placeholder="e.g. Travel Plans / Event Management / Hello" required style="width: 100%; padding: 12px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border); border-radius: var(--radius-sm); color: #fff; outline: none;">
+              </div>
+              <div style="margin-bottom: 18px;">
+                <label style="display: block; font-size: 13px; font-weight: 600; color: var(--text-sub); margin-bottom: 6px;">Message</label>
+                <textarea id="c-body" rows="4" placeholder="Your message here..." required style="width: 100%; padding: 12px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border); border-radius: var(--radius-sm); color: #fff; outline: none; font-family: inherit;"></textarea>
+              </div>
+              <button type="submit" class="btn btn-gradient" style="width: 100%; justify-content: center;">
+                <i data-lucide="send" style="width: 16px; height: 16px;"></i>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p style="font-size: 15px; color: #fff; font-weight: 700; margin-bottom: 6px;">
+        NANDESWAR P S &bull; NANDU
+      </p>
+      <p>&copy; 2026 Irinjalakuda, Kerala &bull; Football Captain &bull; Traveler &bull; Karyasthan Catering</p>
+      <p style="margin-top: 10px;">
+        <a href="resume.html" target="_blank">Print Resume</a> &bull; 
+        <a href="https://wa.me/917356154634" target="_blank">Chat on WhatsApp</a> &bull; 
+        <a href="#about">Back to Top</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeLightbox()">
+        <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Enlarged View" class="lightbox-img">
+      <div class="lightbox-info">
+        <h3 id="lightbox-title" class="lightbox-title"></h3>
+        <p id="lightbox-desc" class="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Initialize icons
+    lucide.createIcons();
+
+    // Gallery Filter Logic
+    function filterGallery(category) {
+      // Update tab active state
+      const buttons = document.querySelectorAll('.tab-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      event.currentTarget.classList.add('active');
+
+      const cards = document.querySelectorAll('.media-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Lightbox Modal Logic
+    function openLightbox(imgSrc, title, desc) {
+      document.getElementById('lightbox-img').src = imgSrc;
+      document.getElementById('lightbox-title').innerText = title;
+      document.getElementById('lightbox-desc').innerText = desc;
+      document.getElementById('lightbox').classList.add('active');
+      lucide.createIcons();
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+</body>
+</html>
