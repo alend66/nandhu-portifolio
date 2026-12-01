@@ -16,12 +16,6 @@ A high-performance, dark-themed personal lifestyle, sports, and professional por
 
 This repository is optimized for instant 1-click deployment on [Vercel](https://nandhu-portifolio.vercel.app/):
 
-1. Push this repository to GitHub.
-2. Sign in to [Vercel](https://vercel.com).
-3. Click **Add New Project** &rarr; Select your GitHub repository.
-4. Keep the default settings (Framework Preset: **Other** / Static).
-5. Click **Deploy**!
-====
 ## 📁 Project Structure
 
 ```
